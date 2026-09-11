@@ -1,0 +1,49 @@
+Product Discovery in Product Management means finding and understanding the right product opportunity before building the product.
+
+5. Product Discovery
+
+The main goal is to answer:
+
+“What should we build, for whom, and why?”
+
+It usually involves:
+
+Identify the problem
+Find a real problem or unmet need of users.
+Understand users
+Talk to users, conduct interviews, surveys, and observe their behavior.
+Research the market
+Study competitors, trends, existing solutions, and market demand.
+Generate solutions
+Brainstorm different ways to solve the identified problem.
+Validate ideas
+Test whether users actually want the solution before investing heavily.
+Build a prototype/MVP
+Create a simple version of the idea to test with real users.
+Analyze feedback
+Learn what works, what doesn't, and what needs improvement.
+Simple example
+
+Suppose you're building Eventa, an event discovery/ticketing platform.
+
+Instead of immediately developing an RSVP feature, Product Discovery would ask:
+
+Problem: Students find event registration boring and inconvenient.
+↓
+User research: Talk to students and organizers.
+↓
+Insight: Users dislike long Google Forms and want a faster experience.
+↓
+Idea: One-click/interactive RSVP system.
+↓
+Prototype: Create a simple RSVP flow.
+↓
+Test: Give it to 20–50 students.
+↓
+Feedback: Improve the flow based on their behavior.
+
+So:
+
+Product Discovery = Discover → Understand → Validate → Decide
+
+while Product Delivery = Build → Launch → Measure → Improve.
