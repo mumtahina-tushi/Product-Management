@@ -1,0 +1,15 @@
+7. Scrum
+
+Scrum হলো Agile-এর একটি framework, যেখানে একটি বড় project-কে ছোট ছোট Sprint-এ ভাগ করে কাজ করা হয়।
+
+Scrum-এর প্রধান বিষয়:
+Product Backlog → সব কাজের list
+Sprint → সাধারণত 1–4 সপ্তাহের ছোট development cycle
+Daily Scrum → প্রতিদিন ছোট meeting
+Sprint Review → কী তৈরি হয়েছে তা দেখানো
+Sprint Retrospective → কী ভালো/খারাপ হয়েছে তা আলোচনা
+
+Simple flow:
+Backlog → Sprint Planning → Sprint → Daily Scrum → Review → Retrospective → Next Sprint
+
+👉 Scrum = Agile-এর মধ্যে কাজ করার structured framework.
