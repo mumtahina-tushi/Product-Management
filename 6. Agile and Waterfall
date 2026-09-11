@@ -1,0 +1,58 @@
+Agile and Waterfall are two common project management and software development approaches.
+
+Agile focuses on flexibility, continuous feedback, and iterative development.
+Waterfall follows a structured, sequential process where each phase is completed before moving to the next.
+
+----------------Core Differences---------------------
+
+1. Structure
+Waterfall: Follows a linear, step-by-step process.
+Agile: Divides the project into small iterations or sprints.
+
+2. Flexibility
+Waterfall: Changes are difficult and costly once development has progressed.
+Agile: Requirements can be changed and improved throughout the project.
+
+3. Testing
+Waterfall: Testing is mainly performed after development is completed.
+Agile: Testing is performed continuously during development.
+
+4. Customer Involvement
+Waterfall: Customer involvement is mainly required at the beginning and end.
+Agile: Customers provide feedback throughout the development process.
+
+5. Delivery
+Waterfall: The complete product is usually delivered at the end.
+Agile: Working features are delivered incrementally after each iteration.
+
+------------When to Use Waterfall-----------------
+
+Waterfall is suitable when:
+
+1. Requirements are clear and fixed.
+2. The project has well-defined stages.
+3. Changes are unlikely.
+4. A predictable and structured process is required.
+
+Examples: Construction projects, government projects, and highly regulated systems.
+
+--------------When to Use Agile------------------
+
+Agile is suitable when:
+
+1. Requirements may change frequently.
+2. Continuous customer feedback is important.
+3. The project is complex or dynamic.
+4. Frequent delivery of working features is needed.
+
+Examples: Websites, mobile applications, startups, and modern software products.
+
+--------------Simple Comparison------------------
+
+Waterfall: Plan → Develop → Test → Deliver
+
+Agile: Plan → Develop → Test → Feedback → Improve → Repeat
+
+-------------------Conclusion-------------------
+
+Waterfall is best for stable and predictable projects, while Agile is better for projects where requirements can change and continuous improvement is needed.
