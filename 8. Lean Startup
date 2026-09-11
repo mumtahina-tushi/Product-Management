@@ -1,0 +1,16 @@
+8. Lean Startup
+
+Lean Startup হলো কম সময় ও কম খরচে একটি idea test করে customer feedback-এর মাধ্যমে দ্রুত improve করার approach।
+
+এর মূল concept:
+
+Build → Measure → Learn 🔄
+Build → ছোট একটা version তৈরি করো
+Measure → Customer কীভাবে ব্যবহার করছে তা measure করো
+Learn → Feedback থেকে শেখো
+তারপর আবার improve করে নতুন version তৈরি করো।
+
+Example:
+Eventa-র জন্য পুরো platform একবারে না বানিয়ে আগে basic event discovery + RSVP তৈরি করলে। Users কী পছন্দ করছে দেখে পরে নতুন features যোগ করা।
+
+👉 Lean Startup = Build less → Test fast → Learn → Improve
