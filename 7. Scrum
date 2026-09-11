@@ -13,3 +13,35 @@ Simple flow:
 Backlog → Sprint Planning → Sprint → Daily Scrum → Review → Retrospective → Next Sprint
 
 👉 Scrum = Agile-এর মধ্যে কাজ করার structured framework.
+
+
+The Scrum Framework
+The framework includes three distinct roles that make up a Scrum Team, 
+each with clearly defined accountabilities, five events, and three artifacts. The rules outlined in 
+The Scrum Guide bind together the roles, events, and artifacts, guiding their relationships and interactions.
+
+The 5 Events: The Sprint, Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective
+The 3 Artifacts: Product Backlog, Sprint Backlog, Product Increment
+The 3 Roles: Product Owner, Developer, Scrum Master.
+
+The Scrum Framework's Process
+The Scrum Events
+
+The Sprint is a time-box, which can be any duration but is typically 2 to 4 weeks, during  
+which one or more “Done” (i.e. useable, and at least potentially releasable) Product Increments 
+are created. The Sprint contains all the other events.
+
+Sprint Planning is where the work to be performed in the next Sprint is planned by the Developers. 
+They negotiate a realistic Sprint Goal with the Product Owner, select appropriate items from the 
+Product Backlog to contribute to that goal and plan the work to achieve it.
+
+The Daily Scrum is a 15-minute meeting held by the Developers in the Scrum Team. It is held every 
+day of the Sprint and the Developers use it to reaffirm their commitment to achieving the Sprint 
+Goal and adjust their plans accordingly.
+
+The Sprint Review is held at the end of the Sprint. Its purpose is to make visible to stakeholders 
+what has been delivered in the Sprint, to allow them to formally inspect and suggest adaptations to 
+the Product Backlog to guide ongoing development.
+
+The Sprint Retrospective is an opportunity for the Scrum Team to reflect on the effectiveness of their 
+way of working and create a plan for improvements to be enacted during the next or subsequent Sprints.
