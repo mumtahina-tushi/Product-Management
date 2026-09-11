@@ -1,0 +1,25 @@
+9. MVP — Minimum Viable Product
+
+MVP হলো কোনো product-এর সবচেয়ে basic usable version, যেখানে শুধু প্রয়োজনীয়/core features থাকে যাতে real users-এর কাছ থেকে feedback নেওয়া যায়।
+
+Example: Eventa
+
+পুরো Eventa-তে থাকতে পারে:
+
+Event Discovery + RSVP + Ticketing + Payment + Reviews + Notifications + Organizer Dashboard
+
+কিন্তু MVP হতে পারে শুধু:
+
+Event Discovery + Basic RSVP
+
+যদি users এটি ব্যবহার করে এবং positive feedback দেয়, তখন ধীরে ধীরে অন্য features যোগ করা হবে।
+
+MVP কেন ব্যবহার করা হয়?
+1. Cost কম
+2. দ্রুত launch করা যায়
+3. Real customer feedback পাওয়া যায়
+4. ভুল product বানানোর risk কমে
+
+MVP:
+Build the simplest useful version
+
