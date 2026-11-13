@@ -1,0 +1,209 @@
+# 4. Profit
+
+**Profit is the amount of money remaining after subtracting all relevant costs and expenses from revenue.**
+
+Revenue alone does not indicate whether a product or business is financially successful.
+
+A product can generate significant revenue but still lose money if its costs are too high.
+
+## 4.1 Revenue vs. Profit
+
+| Concept      | Meaning                                                 |
+|--------------|---------------------------------------------------------|
+| Revenue      | Total money earned from selling products or services    |
+| Cost         | Money spent to produce, deliver, and operate the product|
+| Profit       | Revenue remaining after costs and expenses              |
+
+**Formula:**
+
+`Profit = Total Revenue - Total Costs`
+
+### Example
+
+A digital product generates $10,000 in revenue.
+
+- Revenue = $10,000
+- Total Costs = $7,000
+- Profit = $3,000
+
+The business earns $3,000 in profit.
+
+---
+
+## 4.2 Types of Profit
+
+| Type             |  Meaning                                                |
+|------------------|---------------------------------------------------------|
+| Gross Profit     | Revenue minus Cost of Goods Sold (COGS)                 |
+| Operating Profit | Gross profit minus operating expenses                   |
+| Net Profit       | Remaining profit after all expenses, interest, and taxes |
+
+### Gross Profit
+
+Gross profit measures how much money remains after the direct costs of delivering a product.
+
+`Gross Profit = Revenue - COGS`
+
+### Operating Profit
+
+Operating profit measures profitability from the company's core operations.
+
+`Operating Profit = Gross Profit - Operating Expenses`
+
+Operating expenses may include:
+- Marketing
+- Salaries
+- Office expenses
+- Software subscriptions
+- Administrative costs
+
+### Net Profit
+
+Net profit represents the final profit after accounting for all expenses.
+
+`Net Profit = Total Revenue - Total Expenses`
+
+---
+
+## 4.3 Profit Margin
+
+**Profit Margin measures what percentage of revenue becomes profit.**
+
+It helps Product Managers evaluate how efficiently a product generates profit.
+
+**Formula:**
+
+`Profit Margin = (Profit / Revenue) × 100`
+
+### Example
+
+- Revenue = $10,000
+- Profit = $2,000
+
+`Profit Margin = (2000 / 10000) × 100 = 20%`
+
+The business keeps $0.20 as profit for every $1 earned in revenue.
+
+---
+
+## 4.4 Unit Economics
+
+**Unit Economics describes the revenue and costs associated with one unit of a business.**
+
+For digital products, a unit may represent:
+- One customer
+- One transaction
+- One subscription
+- One order
+
+Understanding unit economics helps Product Managers determine whether acquiring and serving customers is financially sustainable.
+
+### Important Unit Economics Metrics
+
+| Metric                 | Meaning                          |
+|------------------------|----------------------------------|
+| CAC                    | Customer Acquisition Cost        |
+| LTV                    | Customer Lifetime Value          |
+| ARPU                   | Average Revenue Per User         |
+| Contribution Margin    | Revenue minus variable costs     |
+
+### Customer Acquisition Cost (CAC)
+
+CAC measures how much it costs to acquire one customer.
+
+**Formula:**
+
+`CAC = Total Acquisition Cost / Number of Customers Acquired`
+
+**Example:**
+- Marketing Spend = $1,000
+- Customers Acquired = 100
+
+`CAC = $10`
+
+The company spends $10 to acquire each customer.
+
+### Customer Lifetime Value (LTV)
+
+LTV estimates the total revenue or contribution a customer generates throughout their relationship with the business.
+
+**Simplified Subscription Formula:**
+
+`LTV = ARPU × Average Customer Lifetime`
+
+**Example:**
+- Monthly ARPU = $20
+- Average Customer Lifetime = 12 months
+
+`LTV = $240`
+
+### LTV vs. CAC
+
+The relationship between LTV and CAC helps determine whether customer acquisition is economically sustainable.
+
+`LTV / CAC = LTV-to-CAC Ratio`
+
+**Example:**
+- LTV = $240
+- CAC = $60
+
+`LTV/CAC = 4`
+
+The customer generates four times their acquisition cost in estimated lifetime value.
+
+> **Important:** LTV and CAC should use consistent definitions. Revenue-based LTV is not the same as profit-based LTV.
+
+---
+
+## 4.5 Contribution Margin
+
+Contribution margin shows how much revenue remains after variable costs.
+
+**Formula:**
+
+`Contribution Margin = Revenue - Variable Costs`
+
+`Contribution Margin Ratio = (Contribution Margin / Revenue) × 100`
+
+This remaining amount contributes toward covering fixed costs and generating profit.
+
+---
+
+## 4.6 Break-Even Point
+
+**Break-Even Point is the point where total revenue equals total costs.**
+
+At break-even:
+
+`Profit = 0`
+
+The business is neither making a profit nor a loss.
+
+### Break-Even Formula
+
+`Break-Even Units = Fixed Costs / Contribution Margin Per Unit`
+
+**Example:**
+- Fixed Costs = $5,000
+- Selling Price Per Unit = $50
+- Variable Cost Per Unit = $30
+- Contribution Margin Per Unit = $20
+
+`Break-Even Units = 5000 / 20 = 250`
+
+The business needs to sell 250 units to break even.
+
+---
+
+## 4.7 What a Product Manager Considers in Profitability
+
+- Is the product generating sustainable revenue?
+- What are the direct and indirect costs?
+- What is the gross margin?
+- How much does acquiring a customer cost?
+- How much value does a customer generate over time?
+- Is the LTV greater than CAC?
+- Are variable costs increasing with growth?
+- How many customers or transactions are required to break even?
+- Can the product scale profitably?
+
