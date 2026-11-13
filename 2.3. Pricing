@@ -1,1 +1,109 @@
 
+# Product Management: 3. Pricing & 4. Profit
+
+Pricing and Profit are two essential business concepts every Product Manager should understand. A product can have excellent features and user experience but still fail if its pricing or profitability model is wrong.
+
+---
+
+# 3. Pricing
+
+**Pricing is the process of determining how much customers should pay for a product or service.**
+
+A Product Manager needs to understand how pricing influences customer acquisition, revenue, market positioning, and product growth.
+
+## 3.1 Common Pricing Strategies
+
+| Strategy                 |         Meaning                         | Example                         |
+|--------------------------|-----------------------------------------|---------------------------------|
+| Cost-Based Pricing       | Cost + Desired Margin                   | Product costs $10, sell for $15 |
+| Value-Based Pricing      | Price based on perceived customer value | Notion, Salesforce              |
+| Competitor-Based Pricing | Price based on competitors              | Ride-sharing services           |
+| Penetration Pricing      | Low initial price to gain market share  | New streaming platform          |
+| Premium Pricing          | High price to communicate exclusivity   | Apple products                  |
+| Freemium                 | Basic features free, premium paid       | Spotify, Canva                  |
+
+### Cost-Based Pricing
+
+The company calculates its product cost and adds a desired profit margin.
+
+**Formula:**
+`Selling Price = Cost + Markup`
+
+**Example:**
+- Product Cost = $10
+- Desired Markup = $5
+- Selling Price = $15
+
+### Value-Based Pricing
+
+The price is determined by the value customers believe they receive from the product rather than only its production cost.
+
+For example, a business may pay more for software that saves hundreds of hours of employee work.
+
+### Competitor-Based Pricing
+
+The company considers competitors' prices when setting its own pricing.
+
+This is particularly useful in highly competitive markets where customers can easily compare alternatives.
+
+### Penetration Pricing
+
+A company initially offers a lower price to attract customers, build market share, and encourage adoption.
+
+The price may increase after establishing a customer base.
+
+### Premium Pricing
+
+A company charges a higher price to communicate superior quality, exclusivity, brand value, or a premium experience.
+
+### Freemium Pricing
+
+The product offers a free version with limited functionality and paid upgrades for advanced features.
+
+The objective is to attract users through free access and convert a percentage of them into paying customers.
+
+---
+
+## 3.2 Pricing Models in Digital Products
+
+| Pricing Model         | Meaning                      | Example                |
+|-----------------------|------------------------------|------------------------|
+| Subscription          | Monthly or yearly payment    | Netflix                |
+| One-Time Payment      | Pay once for access          | Paid software licenses |
+| Usage-Based           | Pay according to usage       | AWS                    |
+| Freemium              | Free tier with paid upgrades | Spotify, Canva         |
+| Tiered Pricing        | Multiple packages for        |                        |
+|                       | different customer segments  | HubSpot                |
+| Per-Seat Pricing      | Pay based on number of users | Slack                  |
+
+---
+
+## 3.3 Example: Canva
+
+Canva demonstrates how pricing can support different customer segments.
+
+| Plan          | Target Customer              | Business Objective   |
+|---------------|------------------------------|----------------------|
+| Canva Free    | Individuals and beginners    | Attract users        |
+| Canva Pro     | Professionals and creators   | Monetize individuals |
+| Canva Teams   | Organizations                | Monetize teams and businesses |
+
+This strategy allows Canva to serve customers with different needs and willingness to pay.
+
+### Key Concept: Willingness to Pay (WTP)
+
+**Willingness to Pay is the maximum amount a customer is willing to pay for a product or service.**
+
+Understanding WTP helps Product Managers identify the right price and determine whether customers perceive enough value to purchase.
+
+## 3.4 What a Product Manager Considers in Pricing
+
+- Who is the target customer?
+- What value does the product deliver?
+- How much are customers willing to pay?
+- What are competitors charging?
+- Which pricing model supports sustainable growth?
+- Will pricing increase conversion or create friction?
+- How will pricing affect customer retention?
+- Does the price match the product's positioning?
+
