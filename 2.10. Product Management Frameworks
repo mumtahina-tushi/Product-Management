@@ -1,0 +1,1121 @@
+
+# 10. Product Management Frameworks
+
+## 1. Introduction
+
+Product Management involves making decisions about what to build, why to build it, how to build it, and when to build it.
+
+Product Managers frequently deal with limited resources, changing customer needs, business priorities, and competing ideas.
+
+Frameworks help Product Managers approach these decisions systematically.
+
+## 2. What is a Framework?
+
+A Framework is a structured approach, model, or set of guidelines used to understand problems, organize information, and make decisions.
+
+Frameworks provide a common structure for analysing complex situations.
+
+### Why Are Frameworks Important?
+
+Frameworks help Product Managers:
+
+- Organize complex information.
+- Identify problems.
+- Prioritize product features.
+- Evaluate business opportunities.
+- Make informed decisions.
+- Communicate strategies.
+- Measure product performance.
+- Reduce unnecessary assumptions.
+
+### Framework vs Methodology vs Process
+
+| Concept | Meaning |
+|---|---|
+| Framework | A structured way to approach a problem |
+| Methodology | A broader system of principles and practices |
+| Process | A sequence of steps performed to complete a task |
+| Tool | A specific instrument used to perform an activity |
+
+Example:
+
+Agile is a methodology, Scrum is a framework, and a sprint planning meeting is part of a process.
+
+---
+
+## 3. Categories of Product Management Frameworks
+
+Product Management frameworks can be grouped into several categories.
+
+### 3.1 Prioritization Frameworks
+
+Used to determine which features, tasks, or initiatives should receive attention first.
+
+Examples:
+
+- RICE Framework
+- ICE Scoring
+- MoSCoW Method
+- Kano Model
+- Value vs Effort Matrix
+
+### 3.2 Strategy Frameworks
+
+Used to analyse markets, competition, business opportunities, and product direction.
+
+Examples:
+
+- SWOT Analysis
+- PESTLE Analysis
+- Porter's Five Forces
+- Ansoff Matrix
+- Jobs To Be Done
+
+### 3.3 Growth and Metrics Frameworks
+
+Used to understand user behaviour and evaluate product growth.
+
+Examples:
+
+- AARRR Framework
+- HEART Framework
+- North Star Metric
+- OKRs
+- SMART Goals
+
+---
+
+# PART A: PRIORITIZATION FRAMEWORKS
+
+## 4. RICE Framework
+
+RICE is a prioritization framework used to evaluate and rank product initiatives or feature ideas.
+
+RICE stands for:
+
+- Reach
+- Impact
+- Confidence
+- Effort
+
+### 4.1 Reach
+
+Reach measures how many users or customers will be affected by a feature within a specific period.
+
+Example:
+
+If a new feature is expected to reach 1,000 users per month, its Reach is 1,000.
+
+### 4.2 Impact
+
+Impact measures how significantly the feature will affect each user or the desired business outcome.
+
+A commonly used scoring scale:
+
+| Score | Impact |
+|---|---|
+| 3 | Massive |
+| 2 | High |
+| 1 | Medium |
+| 0.5 | Low |
+| 0.25 | Minimal |
+
+### 4.3 Confidence
+
+Confidence measures how certain the team is about its estimates.
+
+Example:
+
+- 100% = High confidence
+- 80% = Medium confidence
+- 50% = Low confidence
+
+Confidence is generally expressed as a decimal in the formula.
+
+### 4.4 Effort
+
+Effort measures how much work is required to complete the initiative.
+
+It is commonly estimated in person-months.
+
+### RICE Formula
+
+RICE Score = (Reach × Impact × Confidence) / Effort
+
+### Practical Example
+
+Suppose an event ticketing platform wants to prioritize three features.
+
+| Feature | Reach | Impact | Confidence | Effort |
+|---|---:|---:|---:|---:|
+| Promo Code | 1000 | 2 | 0.8 | 4 |
+| Calendar Integration | 500 | 1 | 0.9 | 3 |
+| AI Event Assistant | 800 | 2 | 0.7 | 5 |
+
+Calculations:
+
+Promo Code:
+
+(1000 × 2 × 0.8) / 4 = 400
+
+Calendar Integration:
+
+(500 × 1 × 0.9) / 3 = 150
+
+AI Event Assistant:
+
+(800 × 2 × 0.7) / 5 = 224
+
+Based on these illustrative estimates, Promo Code receives the highest RICE score.
+
+### Advantages
+
+- Encourages data-informed prioritization.
+- Makes feature comparisons easier.
+- Considers both impact and effort.
+- Helps teams communicate priorities.
+
+### Limitations
+
+- Estimates may be inaccurate.
+- Different teams may assign different scores.
+- Important strategic initiatives may receive lower scores.
+- A high score does not automatically mean a feature should be built.
+
+---
+
+## 5. ICE Scoring Framework
+
+ICE is another prioritization framework.
+
+ICE stands for:
+
+- Impact
+- Confidence
+- Ease
+
+### Impact
+
+How much positive effect will the initiative create?
+
+### Confidence
+
+How confident are we that the estimated impact will happen?
+
+### Ease
+
+How easy is it to implement the initiative?
+
+### ICE Formula
+
+ICE Score = (Impact × Confidence × Ease) / 3
+
+The three variables are usually scored using a consistent numerical scale.
+
+### Example
+
+| Feature | Impact | Confidence | Ease | ICE Score |
+|---|---:|---:|---:|---:|
+| Search Improvement | 8 | 9 | 7 | 168 |
+| Referral System | 9 | 7 | 5 | 105 |
+| Dark Mode | 4 | 8 | 9 | 96 |
+
+### RICE vs ICE
+
+| RICE | ICE |
+|---|---|
+| Uses Reach | Does not explicitly use Reach |
+| Uses Impact | Uses Impact |
+| Uses Confidence | Uses Confidence |
+| Uses Effort | Uses Ease |
+| Useful for feature prioritization | Useful for quick prioritization |
+
+---
+
+## 6. MoSCoW Method
+
+MoSCoW is a prioritization technique used to classify requirements based on their importance.
+
+MoSCoW stands for:
+
+### 6.1 Must Have
+
+Essential requirements that must be delivered for the product or release to be considered successful.
+
+Example:
+
+A ticketing platform must allow users to complete ticket purchases.
+
+### 6.2 Should Have
+
+Important requirements that provide significant value but are not absolutely essential.
+
+Example:
+
+Automated booking confirmation emails.
+
+### 6.3 Could Have
+
+Useful features that would improve the experience but are not critical.
+
+Example:
+
+Custom profile themes.
+
+### 6.4 Won't Have (This Time)
+
+Requirements intentionally excluded from the current scope.
+
+Example:
+
+Advanced AI-powered event recommendations in the first release.
+
+### Practical Example
+
+| Category | Event Platform Feature |
+|---|---|
+| Must Have | Ticket booking |
+| Should Have | Email confirmation |
+| Could Have | Personalized themes |
+| Won't Have | Advanced AI recommendations |
+
+### Advantages
+
+- Easy to understand.
+- Helps manage scope.
+- Improves communication.
+- Useful during release planning.
+
+### Limitations
+
+- Teams may disagree about priorities.
+- Too many features may be classified as Must Have.
+- It does not provide a numerical ranking.
+
+---
+
+## 7. Kano Model
+
+The Kano Model is a product development framework that helps understand how different product features influence customer satisfaction.
+
+It was developed by Professor Noriaki Kano.
+
+The model categorizes features into different types.
+
+### 7.1 Basic Needs (Must-Be Attributes)
+
+These are expected features.
+
+Customers may not become especially satisfied when these features exist, but their absence creates dissatisfaction.
+
+Example:
+
+A payment application must process payments securely.
+
+### 7.2 Performance Needs (One-Dimensional Attributes)
+
+Customer satisfaction increases as the performance of these features improves.
+
+Example:
+
+Faster delivery generally increases customer satisfaction.
+
+### 7.3 Excitement Needs (Attractive Attributes)
+
+Unexpected features that create additional satisfaction.
+
+Example:
+
+A surprise discount or personalized reward.
+
+### 7.4 Indifferent Attributes
+
+Features that do not significantly affect customer satisfaction.
+
+Example:
+
+A decorative interface element that customers rarely notice.
+
+### 7.5 Reverse Attributes
+
+Features that may create dissatisfaction for certain customers when introduced.
+
+Example:
+
+Too many notifications may annoy users who prefer a simple experience.
+
+### Kano Model Summary
+
+| Category | Customer Reaction |
+|---|---|
+| Basic | Expected |
+| Performance | More is generally better |
+| Excitement | Unexpected delight |
+| Indifferent | Little or no effect |
+| Reverse | May create dissatisfaction |
+
+### Why Is the Kano Model Important?
+
+- Helps identify customer expectations.
+- Improves feature prioritization.
+- Helps avoid unnecessary development.
+- Supports customer satisfaction research.
+
+---
+
+## 8. Value vs Effort Matrix
+
+The Value vs Effort Matrix is a prioritization tool used to compare potential initiatives based on expected value and implementation effort.
+
+It generally contains four quadrants.
+
+### Quadrant 1: High Value, Low Effort
+
+Quick Wins.
+
+These initiatives provide significant benefits with relatively little work.
+
+Priority: High.
+
+### Quadrant 2: High Value, High Effort
+
+Major Projects.
+
+These initiatives provide significant value but require considerable resources.
+
+Priority: Strategic planning.
+
+### Quadrant 3: Low Value, Low Effort
+
+Fill-ins.
+
+These initiatives are easy to complete but provide limited value.
+
+Priority: Low to moderate.
+
+### Quadrant 4: Low Value, High Effort
+
+Time Wasters.
+
+These initiatives consume significant resources without delivering enough value.
+
+Priority: Avoid or reconsider.
+
+---
+
+# PART B: STRATEGY FRAMEWORKS
+
+## 9. SWOT Analysis
+
+SWOT Analysis is a strategic framework used to evaluate internal and external factors affecting a business or product.
+
+SWOT stands for:
+
+- Strengths
+- Weaknesses
+- Opportunities
+- Threats
+
+### 9.1 Strengths
+
+Internal advantages that help a business perform well.
+
+Examples:
+
+- Strong brand reputation.
+- Skilled employees.
+- Reliable technology.
+- Loyal customers.
+
+### 9.2 Weaknesses
+
+Internal limitations that negatively affect performance.
+
+Examples:
+
+- Limited budget.
+- Poor customer support.
+- Technical limitations.
+- Lack of market experience.
+
+### 9.3 Opportunities
+
+External conditions that a business can use to grow.
+
+Examples:
+
+- Emerging markets.
+- New technologies.
+- Changing customer behaviour.
+- Potential partnerships.
+
+### 9.4 Threats
+
+External factors that may negatively affect a business.
+
+Examples:
+
+- New competitors.
+- Economic instability.
+- Regulatory changes.
+- Changing market trends.
+
+### SWOT Example: Event Platform
+
+| Strengths | Weaknesses |
+|---|---|
+| Centralized event discovery | Limited brand awareness |
+| Online ticketing | Dependence on organizer adoption |
+| Digital registration | Operational challenges |
+
+| Opportunities | Threats |
+|---|---|
+| Growing university events | Competitor platforms |
+| Corporate event partnerships | Payment gateway issues |
+| Event automation | Changing customer preferences |
+
+### Internal vs External Factors
+
+| Internal | External |
+|---|---|
+| Strengths | Opportunities |
+| Weaknesses | Threats |
+
+---
+
+## 10. PESTLE Analysis
+
+PESTLE Analysis is a framework used to examine external macro-environmental factors that influence businesses.
+
+PESTLE stands for:
+
+- Political
+- Economic
+- Social
+- Technological
+- Legal
+- Environmental
+
+### Political
+
+Government policies, political stability, taxation, and public-sector decisions.
+
+### Economic
+
+Inflation, interest rates, purchasing power, and economic growth.
+
+### Social
+
+Population trends, culture, lifestyle, education, and consumer behaviour.
+
+### Technological
+
+Technological innovation, automation, AI, and infrastructure.
+
+### Legal
+
+Consumer protection, employment laws, privacy regulations, and compliance requirements.
+
+### Environmental
+
+Climate change, sustainability, environmental regulations, and resource availability.
+
+### Example: Food Delivery Business
+
+| Factor | Example |
+|---|---|
+| Political | Government food delivery policies |
+| Economic | Increasing food and fuel prices |
+| Social | Growing demand for convenience |
+| Technological | AI-based delivery optimization |
+| Legal | Food safety regulations |
+| Environmental | Sustainable packaging |
+
+### SWOT vs PESTLE
+
+SWOT analyses internal and external business factors.
+
+PESTLE focuses specifically on external macro-environmental factors.
+
+---
+
+## 11. Porter's Five Forces
+
+Porter's Five Forces is a business strategy framework developed by Michael Porter.
+
+It helps businesses understand competitive pressure within an industry.
+
+The five forces are:
+
+### 11.1 Competitive Rivalry
+
+How intense is competition among existing businesses?
+
+Example:
+
+Several food delivery platforms competing for the same customers.
+
+### 11.2 Threat of New Entrants
+
+How easy is it for new competitors to enter the market?
+
+Example:
+
+A simple online marketplace may be relatively easy to launch, while building a large logistics network may require significant investment.
+
+### 11.3 Bargaining Power of Suppliers
+
+How much influence do suppliers have over pricing and business operations?
+
+Example:
+
+A business relying on a limited number of payment providers may have less negotiating power.
+
+### 11.4 Bargaining Power of Buyers
+
+How much influence do customers have over pricing and purchasing decisions?
+
+Example:
+
+Customers can easily switch between competing food delivery applications.
+
+### 11.5 Threat of Substitutes
+
+How easily can customers replace a product with an alternative solution?
+
+Example:
+
+Customers may use public transportation instead of ride-hailing services.
+
+### Why Is It Important?
+
+- Helps analyse industry competition.
+- Identifies business risks.
+- Supports strategic decisions.
+- Helps understand market attractiveness.
+
+---
+
+## 12. Ansoff Matrix
+
+The Ansoff Matrix is a strategic framework used to identify business growth opportunities.
+
+It combines existing and new products with existing and new markets.
+
+It has four strategies.
+
+### 12.1 Market Penetration
+
+Existing products in existing markets.
+
+Goal: Increase market share.
+
+Example:
+
+Offering discounts to attract more customers in an existing market.
+
+### 12.2 Market Development
+
+Existing products in new markets.
+
+Goal: Reach new customer segments or geographic markets.
+
+Example:
+
+Expanding an existing food delivery service into a new city.
+
+### 12.3 Product Development
+
+New products in existing markets.
+
+Goal: Offer additional products or features to current customers.
+
+Example:
+
+A ticketing platform introducing venue booking services.
+
+### 12.4 Diversification
+
+New products in new markets.
+
+Goal: Enter entirely new business areas.
+
+Example:
+
+A food delivery company launching a financial technology product for a different customer market.
+
+### Ansoff Matrix
+
+| | Existing Markets | New Markets |
+|---|---|---|
+| Existing Products | Market Penetration | Market Development |
+| New Products | Product Development | Diversification |
+
+Diversification generally involves higher uncertainty because both the product and market are new.
+
+---
+
+## 13. Jobs To Be Done (JTBD)
+
+Jobs To Be Done is a framework that focuses on understanding the underlying reason customers use or purchase a product.
+
+The central idea is that customers do not simply buy products. They use products to accomplish specific jobs.
+
+### What is a Customer Job?
+
+A Customer Job is the progress a person is trying to make in a particular situation.
+
+Example:
+
+A customer does not necessarily want to buy a drill.
+
+The customer wants to create a hole in a wall.
+
+The drill is a tool used to complete that job.
+
+### Three Types of Jobs
+
+#### Functional Jobs
+
+What practical task does the customer want to complete?
+
+Example: Find transportation.
+
+#### Emotional Jobs
+
+How does the customer want to feel?
+
+Example: Feel safe while travelling.
+
+#### Social Jobs
+
+How does the customer want others to perceive them?
+
+Example: Appear professional and organized.
+
+### JTBD Statement Template
+
+"When [situation], I want to [motivation], so I can [expected outcome]."
+
+Example:
+
+"When I discover an interesting university event, I want to register online, so I can secure my participation without complicated procedures."
+
+### Why Is JTBD Important?
+
+- Helps identify real customer motivations.
+- Prevents feature-focused thinking.
+- Supports product innovation.
+- Helps identify competitors and alternatives.
+- Improves customer research.
+
+---
+
+# PART C: GROWTH AND METRICS FRAMEWORKS
+
+## 14. AARRR Framework (Pirate Metrics)
+
+AARRR is a growth framework popularized by Dave McClure.
+
+It helps businesses analyse the customer lifecycle.
+
+AARRR stands for:
+
+- Acquisition
+- Activation
+- Retention
+- Referral
+- Revenue
+
+### 14.1 Acquisition
+
+How do customers discover your product?
+
+Examples:
+
+- Social media.
+- Search engines.
+- Paid advertising.
+- Referrals.
+- Partnerships.
+
+Key Metrics:
+
+- Website visits.
+- Sign-ups.
+- Customer Acquisition Cost.
+
+### 14.2 Activation
+
+Do users experience the product's initial value?
+
+Examples:
+
+- Completing registration.
+- Booking the first ticket.
+- Completing the first transaction.
+
+Key Metrics:
+
+- Activation Rate.
+- Onboarding Completion Rate.
+- First Purchase Rate.
+
+### 14.3 Retention
+
+Do users continue using the product?
+
+Examples:
+
+- Returning to the application.
+- Booking another ticket.
+- Renewing a subscription.
+
+Key Metrics:
+
+- Retention Rate.
+- Churn Rate.
+- Daily Active Users.
+- Monthly Active Users.
+
+### 14.4 Referral
+
+Do existing users recommend the product to others?
+
+Examples:
+
+- Sharing referral links.
+- Inviting friends.
+- Recommending the service.
+
+Key Metrics:
+
+- Referral Rate.
+- Invitations Sent.
+- Viral Coefficient.
+
+### 14.5 Revenue
+
+Does the product generate income?
+
+Examples:
+
+- Subscription payments.
+- Ticket commissions.
+- Transaction fees.
+- Premium services.
+
+Key Metrics:
+
+- Monthly Recurring Revenue.
+- Average Revenue Per User.
+- Customer Lifetime Value.
+
+### AARRR Summary
+
+| Stage | Main Question |
+|---|---|
+| Acquisition | How do users find us? |
+| Activation | Do users experience initial value? |
+| Retention | Do users return? |
+| Referral | Do users recommend us? |
+| Revenue | How do we earn money? |
+
+---
+
+## 15. HEART Framework
+
+The HEART Framework is a user experience measurement framework developed by Google researchers.
+
+HEART stands for:
+
+- Happiness
+- Engagement
+- Adoption
+- Retention
+- Task Success
+
+### Happiness
+
+How satisfied are users with the product?
+
+Metrics:
+
+- Customer Satisfaction Score.
+- Net Promoter Score.
+- User feedback.
+
+### Engagement
+
+How actively do users interact with the product?
+
+Metrics:
+
+- Sessions per user.
+- Time spent.
+- Interaction frequency.
+
+### Adoption
+
+Are new users starting to use the product?
+
+Metrics:
+
+- New registrations.
+- Feature adoption.
+- First-time users.
+
+### Retention
+
+Do users continue using the product over time?
+
+Metrics:
+
+- Returning users.
+- Retention rate.
+- Subscription renewals.
+
+### Task Success
+
+Can users complete important tasks successfully?
+
+Metrics:
+
+- Task completion rate.
+- Error rate.
+- Time to complete a task.
+
+---
+
+## 16. North Star Metric
+
+A North Star Metric is a key measurement that represents the core value a product delivers to its customers.
+
+It helps teams align their efforts around a meaningful product outcome.
+
+### Characteristics of a Good North Star Metric
+
+A good North Star Metric should:
+
+- Reflect customer value.
+- Represent meaningful product usage.
+- Connect with business success.
+- Be measurable.
+- Encourage sustainable growth.
+
+### Examples
+
+| Product | Possible North Star Metric |
+|---|---|
+| Spotify | Time spent listening |
+| Airbnb | Nights booked |
+| Marketplace | Successful transactions |
+| Online Learning Platform | Lessons completed |
+| Event Platform | Successful event registrations |
+
+A North Star Metric should reflect actual product value, not merely vanity metrics.
+
+### North Star Metric vs Vanity Metric
+
+Vanity Metrics may look impressive but do not necessarily indicate meaningful business progress.
+
+Example:
+
+Having 100,000 social media followers does not automatically mean customers are purchasing products.
+
+A meaningful metric might be the number of successful transactions.
+
+---
+
+## 17. OKRs (Objectives and Key Results)
+
+OKR stands for Objectives and Key Results.
+
+It is a goal-setting framework used to align teams and measure progress.
+
+### Objective
+
+An Objective describes what a team wants to achieve.
+
+It should be clear, meaningful, and inspiring.
+
+Example:
+
+Improve the event booking experience.
+
+### Key Results
+
+Key Results are measurable outcomes that indicate whether the objective has been achieved.
+
+Example:
+
+- Increase booking conversion rate from 10% to 15%.
+- Reduce booking completion time by 30%.
+- Increase successful payment completion to 95%.
+
+### OKR Structure
+
+Objective: Improve the event booking experience.
+
+Key Results:
+
+1. Increase conversion rate to 15%.
+2. Reduce checkout abandonment by 20%.
+3. Achieve 95% successful payment completion.
+
+### OKR vs KPI
+
+| OKR | KPI |
+|---|---|
+| Goal-setting framework | Performance measurement |
+| Defines desired outcomes | Tracks ongoing performance |
+| Often time-bound | Often continuously monitored |
+| Supports strategic alignment | Supports operational monitoring |
+
+---
+
+## 18. SMART Goals
+
+SMART is a framework used to create clear and measurable goals.
+
+SMART stands for:
+
+### Specific
+
+The goal should clearly explain what needs to be achieved.
+
+### Measurable
+
+Progress should be measurable using specific indicators.
+
+### Achievable
+
+The goal should be realistic with available resources.
+
+### Relevant
+
+The goal should support broader business or product objectives.
+
+### Time-Bound
+
+The goal should have a deadline.
+
+### Example
+
+Weak Goal:
+
+Increase app users.
+
+SMART Goal:
+
+Increase monthly active users by 20% within the next three months through improved onboarding and referral campaigns.
+
+---
+
+# 19. Choosing the Right Framework
+
+Different frameworks solve different problems.
+
+| Business Question | Recommended Framework |
+|---|---|
+| Which feature should we build first? | RICE |
+| Which requirements are essential? | MoSCoW |
+| How will features affect satisfaction? | Kano Model |
+| What are our strengths and weaknesses? | SWOT |
+| What external factors affect the business? | PESTLE |
+| How competitive is the market? | Porter's Five Forces |
+| How can we grow the business? | Ansoff Matrix |
+| Why do customers use a product? | JTBD |
+| Where are users dropping off? | AARRR |
+| How is the user experience performing? | HEART |
+| What should the team focus on? | OKRs |
+| How should we define a goal? | SMART |
+
+## 20. Common Mistakes When Using Frameworks
+
+1. Using frameworks without understanding the problem.
+2. Treating framework scores as absolute truth.
+3. Using too many frameworks for a simple decision.
+4. Making decisions based on assumptions instead of evidence.
+5. Ignoring customer feedback.
+6. Confusing metrics with actual customer value.
+7. Failing to update frameworks when circumstances change.
+8. Treating frameworks as substitutes for critical thinking.
+
+## 21. Key Takeaways
+
+- Frameworks provide structured approaches to complex decisions.
+- RICE helps prioritize initiatives using Reach, Impact, Confidence, and Effort.
+- ICE provides a simpler prioritization approach.
+- MoSCoW classifies requirements based on importance.
+- Kano helps understand how features influence satisfaction.
+- SWOT analyses internal and external business factors.
+- PESTLE evaluates external macro-environmental factors.
+- Porter's Five Forces analyses competitive pressure.
+- Ansoff identifies business growth strategies.
+- JTBD focuses on customer motivations and desired progress.
+- AARRR analyses the customer lifecycle.
+- HEART measures user experience.
+- North Star Metrics connect customer value with business growth.
+- OKRs align teams around measurable objectives.
+- SMART helps define effective goals.
+
+## 22. Practice Tasks
+
+### Task 1: Feature Prioritization
+
+Imagine you are managing a food delivery application.
+
+Prioritize these features using RICE:
+
+- Real-time order tracking.
+- Referral program.
+- Dark mode.
+- Faster checkout.
+- AI-based recommendations.
+
+Assign Reach, Impact, Confidence, and Effort values.
+
+Calculate the RICE scores and explain your ranking.
+
+### Task 2: Business Analysis
+
+Choose a company and conduct a SWOT Analysis.
+
+Identify:
+
+- Three Strengths.
+- Three Weaknesses.
+- Three Opportunities.
+- Three Threats.
+
+### Task 3: Growth Analysis
+
+Choose an online learning platform.
+
+Create an AARRR funnel and suggest at least two metrics for each stage.
+
+### Task 4: Customer Research
+
+Choose a product and write three JTBD statements.
+
+Identify the functional, emotional, and social jobs behind the product.
+
+### Task 5: Goal Setting
+
+Create one Objective and three measurable Key Results using the OKR framework.
+
+---
+
+## 23. Further Reading
+
+- Intercom — RICE Prioritization Framework.
+- Strategyzer — Business Strategy Frameworks.
+- Google Research — HEART Framework.
+- Dave McClure — Startup Metrics for Pirates.
+- The Lean Startup by Eric Ries.
+- Competing Against Luck by Clayton Christensen.
+- Measure What Matters by John Doerr.
+- Good Strategy Bad Strategy by Richard Rumelt.
+
+---
